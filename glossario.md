@@ -17,10 +17,7 @@ Aviso de Negociação de Ações. Comprovante de operação de negociação de a
 No contexto deste sistema, Ativo significa o mesmo que Ativo Financeiro.    
 
 ### Ativo Financeiro:    
-Valor mobiliário que, geralmente, confere ao seu titular um crédito ou um direito de propriedade sobre a entidade emissora, tais como instrumentos de divida e ações.    
-
-### BM&F BOVESPA:  
-Constituída em 2008 pela integração entre a Bovespa Holding S.A. e a Bolsa de Mercadorias & Futuros-BM&F S.A., as duas maiores bolsas da América Latina. Essa Bolsa conta com um elenco completo de produtos de operações com ações, derivativos, commodities, balcão e operações estruturadas, entre elas contratos de índices, taxas de juro, câmbio, créditos da dívida externa, café, boi gordo, soja, milho, açúcar, etanol e produtos ambientais. As negociações na BM&F Bovespa são por meio de pregões de viva voz, eletrônico e via internet.    
+Valor mobiliário que, geralmente, confere ao seu titular um crédito ou um direito de propriedade sobre a entidade emissora, tais como instrumentos de divida e ações.        
 
 ### BOLSA DE VALORES:
 Sociedade civil sem fins lucrativos e com funções de interesse público, tais como: manutenção de local físico ou de um sistema eletrônico de negociação, entre seus membros, de títulos e valores mobiliários; divulgação com velocidade, amplitude e detalhe das operações de compra e venda de títulos e valores mobiliários; preservação de alto padrão ético de negociação; fiscalização de seus membros, as sociedades corretoras de valores mobiliários, como órgão auxiliar da CVM; e preservação da autonomia de sua ampla esfera de responsabilidade.    
@@ -47,7 +44,7 @@ Preço registrado no ato da negociação com títulos em bolsa de valores.
 Serviço de guarda de títulos e de exercício de direitos prestado aos investidores. 
 
 ### DARF
-Documento de Arrecadação da Receita Federal.  
+Documento de Arrecadação da Receita Federal. Boleto com informações para pagamento de tributos e obrigações feredais.  
 
 ### DATA DE VENCIMENTO DA OPÇÃO
 O dia em que se extingue o direito de uma opção. A partir da data de vencimento extingue-se o direito do detentor exercer a compra ou venda da ação-objeto no mercado à vista. Há dois tipos de opções: a Americana (adotada no mercado brasileiro), na qual o detentor do direito pode exercê-lo até a data de vencimento; e a Européia, na qual o detentor do direito pode exercê-lo apenas na data do vencimento. Na Bovespa, a data de vencimento corresponde à quarta-feira mais próxima do dia 15 de todos os meses.  
@@ -147,9 +144,6 @@ Termo utilizado de forma genérica para designar todas os títulos cuja remunera
 
 ### SÉRIE DE OPÇÕES
 Expressão que denomina opções do mesmo tipo (compra ou venda) sobre um mesmo ativo, com o mesmo vencimento, e o mesmo preço de exercício.  
-
-### SWAP
-Contrato de troca de indexadores, que funciona como hedge (proteção), permitindo conseqüentemente aos participantes do mercado se protegerem dos riscos inerentes aos ativos que operam. Por exemplo, um exportador não quer correr os riscos de uma oscilação cambial. Suas receitas são em dólares e despesas em reais, não interessando a ele, portanto, correr o risco da variação do câmbio. Em virtude dessa situação ele pode fazer um swap com um contrato de DI contra dólar. Nesse caso o banco assume o risco em dólar e, em troca, o exportador conta com os juros do DI, que é um ativo corrigido pela taxa diária dos juros. Os índices mais utilizados atualmente são o DI, dólar comercial e flutuante, IGP-M, ouro, taxa Selic, entre outros.  
 
 ### TAXA DE ADMINISTRAÇÃO
 Taxa cobrada pela instituição financeira pela administração de um fundo de investimento. Como se trata da remuneração do serviço prestado pela instituição, fica a critério dela estabelecer o valor percentual dessa taxa que, no entanto, está pré-estabelecida no regulamento do fundo. Dessa maneira, se o regulamento disser que a taxa é de 2%, esta é a taxa anual. Todo fundo de investimento tem uma taxa de administração e o valor dela varia de acordo com o perfil do fundo.  
