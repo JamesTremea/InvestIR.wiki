@@ -2,5 +2,7 @@
 
 <sub>A system intended to help small investors to calculate incoming taxes related to trading stocks and its derivatives</sub>
 
-# Documentação do Sistema  
+# Documentação do Sistema 
+ - [Documento de Visão](./documento_visao) 
  - [Glossário](./glossario)
+ 
