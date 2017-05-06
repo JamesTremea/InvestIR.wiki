@@ -5,7 +5,7 @@
 
 ## 2. Definições
 <sub> _Este documento apresenta apenas um grupo de conceitos gerais._ <br>
-_ A maior parte das definições aqui descritas foram obtidas do site: https://www.rico.com.vc/educacional/dicionario-de-financas?gclid=CjwKEAjw3KDIBRCz0KvZlJ7k4TgSJABDqOK7NIOQoZyaG0pjGcZkEZStvNXOa5zhi6Ear_aqGETq6BoCQJDw_wcB</sub>  
+_ A maior parte das definições aqui descritas foram obtidas do site: https://www.rico.com.vc/aprenda/dicionario-de-financas </sub>  
 
 ### Ação:   
 Título de renda variável que representa a menor fração do capital de uma empresa.  
