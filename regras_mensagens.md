@@ -1,0 +1,249 @@
+﻿# Especificações de Regras de Negócio e Mensagens do Sistema 
+
+## 1. Regras de Negócio
+<sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
+
+<a name="rng001"/> 
+   
+### RNG001 - Somente usuários cadastrados podem acessar o sistema.  
+Todo usuário precisa efetuar um cadastro básico com, pelo menos, seu Nome, Senha e e-mail para poder acessar o sistema.   
+
+   
+<a name="rng002"/> 
+
+### RNG002 - Somente usuários Premium terão acesso a algumas funcionalidades.     
+As seguintes funcionalidades só estarão disponíveis aos usuários Premium:   
+Inclusão automatizada de Notas de Corretagem;   
+Emissão de relatório anual para IRPF;    
+Aviso, por e-mail, de Imposto a pagar;    
+Emissão de DARF.   
+        
+   
+<a name="rng003"/>  
+
+### RNG003 - Cálculo de imposto - geral   
+Somente há tributação de IR quando há lucro na venda de ativos         
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)           
+   
+
+<a name="rng004"/>  
+
+### RNG004 - Data da tributação - geral
+A tributação será aplicada no vencimento de uma operação ou no momento do seu encerramento, isto é, quando se vende ativos que estão em carteira ou quando se compram ativos que foram vendidos a descoberto.
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)        
+    
+
+<a name="rng005"/>  
+
+### RNG005 - IRRF  
+O Imposto de Renda Retido na Fonte (IRRF) cobrado em todas as operações poderá ser descontado em qualquer operação que resulte em pagamento de imposto de renda, seja ela no mesmo mês ou em qualquer mês subsequente. 
+Caso haja IRRF residual acumulado no final de um ano fiscal, este pode ser restituído ou compensado na declaração de ajuste anual.         
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)
+
+   
+<a name="rng006"/>  
+
+### RNG006 - IR em operações normais (Operações à vista)   
+As operações de venda, no mercado normal, de Ações, Ouro ativo financeiro, Opções, mercado a termo e Futuros são tributadas em 15% sobre os lucros auferidos no mês.  
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+        
+   
+<a name="rng007"/>  
+
+### RNG007 - IR em operações intraday (Operações daytrade)   
+As operações de venda daytrade de Ações, Ouro ativo financeiro e Opções são tributadas em 20% sobre os lucros auferidos no mês.          
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+  
+<a name="rng008"/>  
+
+### RNG008 - IR em operações com FII's
+Todas as operações de venda de FII's são tributadas em 20% sobre os lucros auferidos no mês.          
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+  
+<a name="rng009"/>  
+
+### RNG009 - Isenção em operações com ações   
+Pessoas físicas que realizarem vendas de ações que, somadas no mês, não ultrapassem o valor de R$ 20.000,00, ficam isentas de pagamento de imposto de renda, independente de ter auferido ou não lucro nessas vendas. 
+Essa isenção é apenas para operações normais de venda de ações. Operações daytrade não têm isenção, porém são contabilizadas para efeito de totalização das vendas no mês.   
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+  
+<a name="rng010"/>  
+
+### RNG010 - Isenção em operações com Ouro ativo financeiro   
+Pessoas físicas que realizarem vendas de Ouro ativo financeiro que, somadas no mês, não ultrapassem o valor de R$ 20.000,00, ficam isentas de pagamento de imposto de renda, independente de ter auferido ou não lucro nessas vendas. 
+Essa isenção é apenas para operações normais de venda de Ouro ativo financeiro. Operações daytrade não têm isenção, porém são contabilizadas para efeito de totalização das vendas no mês.   
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+  
+<a name="rng011"/>  
+
+### RNG011 - Compensação de prejuízos passados/acumulados   
+Todo e qualquer prejuízo auferido em operações na bolsa poderá ser abatido dos lucros em operações no mesmo mês ou em meses futuros. 
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+
+<a name="rng012"/>  
+
+### RNG012 - Compensação de prejuízos passados/acumulados    
+Não é possível abater prejuízo futuro, ou seja, o prejuízo de um mês não pode ser abatido de impostos devidos em meses anteriores ao do prejuízo.    
+[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+
+  
+<a name="rng013"/>  
+
+### RNG013 - Compensação de prejuízos passados/acumulados    
+Os prejuízos de operações normais só podem ser abatidos de impostos devidos de operações normais, assim como os prejuízos de operações daytrade só podem ser abatidos de impostos devidos de operações daytrade, mesmo que estes ocorram em um mesmo mês fiscal.   
+
+
+<a name="rng014"/>  
+
+### RNG014 - 
+
+
+  
+<a name="rng015"/>  
+
+### RNG015 - 
+
+
+
+<a name="rng016"/>  
+
+### RNG016 - 
+
+
+  
+<a name="rng017"/>  
+
+### RNG017 - 
+
+
+
+<hr>
+  
+## 2. Mensagens do Sistema  
+<sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
+
+<a name="msg001"/>  
+
+### MSG001: 
+Nome de usuário ou senha inválido, por favor tente novamente. (**Notificação**) 
+ 
+
+<a name="msg002"/> 
+
+### MSG002:  
+Não há ativos cadastrados em sua carteira. Deseja cadastrá-los agora? (**Notificação**)  
+
+
+<a name="msg003"/>  
+
+### MSG003:  
+Você tem certeza que deseja excluir definitivamente o registro? (**Alerta.**)  
+
+
+<a name="msg004"/>  
+
+### MSG004: 
+Confirma descartar as alterações? (**Notificação**)
+
+
+<a name="msg005"/>  
+
+### MSG005:  
+Falha na conexão. Tente novamente mais tarde ou verifique a sua conexão com a internet.(**Erro**)   
+
+
+<a name="msg006"/>     
+
+### MSG006:  
+Erro ao realizar a importação da nota (**Error**)
+
+
+<a name="msg007"/>    
+
+### MSG007:  
+Nota de corretagem importada com sucesso  (**Notificação**)
+
+
+<a name="msg008"/>    
+
+### MSG008:  
+Não há imposto a pagar relativo ao mês mmm/yy. (**Notificação**)
+
+
+<a name="msg009"/>    
+
+### MSG009:  
+O imposto devido relativo ao mês de mmm/yy é de R$ xxx,xx com vencimento em dd/mm/yy. (**Notificação**)
+
+
+<a name="msg010"/>    
+
+### MSG010  
+
+
+
+<a name="msg011"/>    
+
+### MSG011  
+
+
+
+<a name="msg012"/>    
+
+### MSG012  
+
+
+ 
+<a name="msg013"/>    
+
+### MSG013  
+ 
+
+
+<a name="msg014"/>    
+
+### MSG014  
+
+
+
+<a name="msg015"/>    
+
+### MSG015  
+
+
+
+<a name="msg016"/>    
+
+### MSG016  
+
+
+
+<a name="msg017"/>    
+
+### MSG017 
+
+
+
+<a name="msg018"/>    
+
+### MSG018     
+
+
+
+<a name="msg019"/>
+
+### MSG019     
+
+
+
+<a name="msg020"/>
+
+### MSG020     
+
+
+    

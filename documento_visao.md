@@ -16,16 +16,24 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ### Cliente  
 
- 1. **Nome**: _Usuário do Sistema_  
+ 1. **Nome**: _Usuário comum_  
    - **Descrição**: _Pequeno ou médio investidor da Bolsa de Valores que não dispõe de assessoria contábil especializada em Direito Tributário._  
-   - **Responsabilidades**: _proceder a avaliação e a assertividade dos documentos de análise do sistema a ser desenvolvido, informar ao time de desenvolvimento sobre necessidades de ajuste ou adequação das funcionalidades, garantir que o sistema será mantido._   
+   - **Responsabilidades**: _Informa ao time de desenvolvimento sobre necessidades de ajuste ou adequação das funcionalidades, fornecer informações das transações financeiras executadas em bolsa._   
+
+ 2. **Nome**: _Usuário premium_  
+   - **Descrição**: _Idem ao Usuário comum, porém adquiriu o pacote premium, pago._  
+   - **Responsabilidades**: _Oferece suporte financeiro e define as principais funcionalidades do sistema. Informa ao time de desenvolvimento sobre necessidades de ajuste ou adequação das funcionalidades, fornecer informações das transações financeiras executadas em bolsa._  
 
 
 ### Time de Desenvolvimento
 
- 1. **Nome**: _Equipe de Desenvolvimento_  
-   - **Descrição**: _Professor e Aluno da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017._  
-   - **Responsabilidades**: _Professor Rodrigo Perozzo Noll será responsável pelo gerenciamento do projeto, orientando seu aluno  que terá, como responsabilidade, executar a análise, o desenvolvimento, testes, implementação e correções do sistema_   
+ 1. **Nome**: _Professor - Rodrigo Perozzo Noll_  
+   - **Descrição**: _Professor da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017._  
+   - **Responsabilidades**: _ será responsável pelo gerenciamento do projeto, orientando seu aluno para que esse possa executar a análise, o desenvolvimento, testes, implementação e correções do sistema_   
+
+2. **Nome**: _Aluno - James Maurício Tremea_  
+   - **Descrição**: _Aluno da disciplina de Laboratório de Desenvolvimento de Software do Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas do primeiro semestre de 2017._  
+   - **Responsabilidades**: _Será responsável pela execução da análise, do desenvolvimento, testes, implementação e correções do sistema_   
 
 
 ## 4. Descrição do Produto  
@@ -34,13 +42,12 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  - O aplicativo InvestIR  
  - É um sistema de cálculo dos tributos federais sobre as operações na Bolsa de Valores  
  - Que tem como principal benefício a automatização do cálculo dos tributos, levando em consideração todas as deduções previstas na legislação tributária bem como os prejuízos históricos acumulados pelo investidor evitando, assim, o pagamento de tributos indevidos bem como multas por inadimplência.
- - Ao contrário de outros softwares, como Calc1, que é cobrado por mês em que é usado,  
- - Nosso produto tem apenas um custo inicial de aquisição, não sendo cobrado nada mais dos usuários._
+ - Ao contrário de outros softwares, como Calc1, que é cobrado por mês em que é usado,  - Nosso produto tem apenas um custo inicial de aquisição, não sendo cobrado nada mais dos usuários._
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
 ### 1. Manter informações do Usuário   
- - **Benefício**: Critico 
+ - **Benefício**: Crítico 
  - **Funcionalidades**:  
     1. Cadastrar Usuário  
        - Usuário realiza cadastro no sistema;
@@ -48,15 +55,17 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
        - Usuário mantém seus dados pessoais atualizados no sistema;  
 
 ### 2. Manter informações da carteira do Usuário 
- - **Benefício**: Critico 
+ - **Benefício**: Crítico 
  - **Funcionalidades**:  
     1. Inclusão inicial dos dados da carteira  
        - O Usuário insere  as informações de sua carteira de investimentos bem como seu saldo credor, caso exista.
-    2. Inclusão de notas de corretagem  
-       - O Usuário importa, automática ou manualmente, os dados das notaas de corretagem das operações realizadas em bolsa.  
+    2. Inclusão de notas de corretagem manualmente 
+       - O Usuário importa, automática ou manualmente, os dados das notas de corretagem das operações realizadas em bolsa.  
+    3. Inclusão de notas de corretagem de forma automatizada 
+       - O Usuário importa, de forma automatizada, os dados das notas de corretagem das operações realizadas em bolsa, a partir de arquivos do tipo .xls, .xlsx, XML, formato CSV ou PDF(Não é garantida a compatibilidade). Esta funcionalidade estará disponível apenas para os usuários Premium.
 
 ### 3. Calcular imposto devido  
- - **Benefício**: Critico 
+ - **Benefício**: Crítico 
  - **Funcionalidades**:  
     1. Calcular o imposto devido sobre as operações realizadas no mês  
        - O sistema calcula o imposto, caso exista, sobre as operações realizadas no mês, respeitando todas as regras e legislação pertinentes. 
@@ -66,16 +75,16 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  - **Benefício**: Interessante 
  - **Funcionalidades**:  
     1. Geração de DARF:
-	- Caso haja imposto a pagar, calculado na funcionalidade 3.1, o sistema deve gerar, no início do mês seguinte, um DARF com as informações necessárias para a quitação dos tributos devidos, bem como a sua data de vencimento.  
+	- Caso haja imposto a pagar, calculado na funcionalidade 3.1, o sistema deve gerar, no início do mês seguinte, um DARF com as informações necessárias para a quitação dos tributos devidos, bem como a sua data de vencimento. Esta funcionalidade estará disponível apenas para os usuários Premium.  
 
 
 ### 5. Alertar o usuário da existência de imposto a pagar  
  - **Benefício**: Crítico 
  - **Funcionalidades**:  
     1. Alerta de imposto devido em janela do sistema:
-	- O sistema deve alertar o usuário, através de uma janela de alerta, de que há imposto a pagar sobre as operações do mês anterior. 
+	- O sistema deve alertar o usuário, através de uma janela de alerta no próprio sistema, de que há imposto a pagar sobre as operações do mês anterior. 
     2. Envio de mensagem por correio eletrônico:  
-       - O sistema deve enviar ao usuário um e-mail informando que há imposto a pagar sobre as operações do mês anterior. 
+       - O sistema deve enviar ao usuário um e-mail informando que há imposto a pagar sobre as operações do mês anterior. Esta funcionalidade estará disponível apenas para os usuários Premium. 
 
 ### 6. Registrar operações diversas   
  - **Benefício**: Importante 
@@ -89,7 +98,7 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  - **Benefício**: Importante 
  - **Funcionalidades**:  
     1. Gerar relatório anual 
-       - O sistema gera um relatório completo com todas as informações necessárias para o preenchimento da Declaração de Ajuste Anual do IRPF, separado por cada tipo de ficha a ser preenchido na declaração.  
+       - O sistema gera um relatório completo com todas as informações necessárias para o preenchimento da Declaração de Ajuste Anual do IRPF, separado por cada tipo de ficha a ser preenchido na declaração. Esta funcionalidade estará disponível apenas para os usuários Premium.  
 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
