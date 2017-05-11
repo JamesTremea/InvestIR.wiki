@@ -100,13 +100,16 @@ Os prejuízos de operações normais só podem ser abatidos de impostos devidos 
 
 <a name="rng014"/>  
 
-### RNG014 - 
-
+### RNG014 - Abatimento de despesas
+As despesas efetivamente pagas constantes em notas de corretagem para a realização de operações de compra ou venda (corretagens, taxas de custódia etc.) podem ser consideradas na apuração do ganho líquido, sendo acrescidas ao preço de compra e deduzidas do preço de venda dos ativos ou contratos negociados.
+[(Perguntão IRPF)]-(https://www.receita.fazenda.gov.br/PessoaFisica/IRPF/2006/perguntas/AplicFinanRenFixaRenVariavel.htm)
 
   
 <a name="rng015"/>  
 
-### RNG015 - 
+### RNG015 - Compensação de prejuízos passados/acumulados - FII's   
+Os prejuízos de operações com FII's só podem ser abatidos de impostos devidos de operações operações com FII's.
+[(IN RFB 1585)]-(http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
 
 
 
