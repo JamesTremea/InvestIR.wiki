@@ -5,4 +5,5 @@
 # Documentação do Sistema 
  - [Documento de Visão](./documento_visao) 
  - [Glossário](./glossario)
- - [Regras e Mensagens](./regras_mensagens)
+ - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
+ - [Requisitos Não Funcionais](./ReqNaoFuncionais)

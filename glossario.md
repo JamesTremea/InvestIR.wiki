@@ -4,11 +4,10 @@
 <sub> _Este documento apresenta um grupo de conceitos e suas definições._ </sub>  
 
 ## 2. Definições
-<sub> _Este documento apresenta apenas um grupo de conceitos gerais._ <br>
-_ A maior parte das definições aqui descritas foram obtidas do site: https://www.rico.com.vc/aprenda/dicionario-de-financas </sub>  
+<sub> _Este documento apresenta apenas um grupo de conceitos gerais._</sub>  
 
 ### Ação:   
-Título de renda variável que representa a menor fração do capital de uma empresa.  
+Título de renda variável que representa a menor fração do capital de uma empresa.[dicionario-de-finanças](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
 
 ### ANA:
 Aviso de Negociação de Ações. Comprovante de operação de negociação de ações enviado pelas bolsas de valores ao investidor.     
