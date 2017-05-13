@@ -7,3 +7,7 @@
  - [Glossário](./glossario)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
+
+# Diagramas
+ - [Diagrama de CAso de Uso](./UC_InvestIR.svg)
+ - [Diagrama de CAso de Uso](./UC_InvestIR.png)

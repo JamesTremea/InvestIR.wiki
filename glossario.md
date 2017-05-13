@@ -1,69 +1,117 @@
 ﻿#Glossário  
 
 ## 1. Informações Gerais  
-<sub> _Este documento apresenta um grupo de conceitos e suas definições._ </sub>  
+<sub> Este documento apresenta um grupo de conceitos e suas definições. </sub>  
 
 ## 2. Definições
-<sub> _Este documento apresenta apenas um grupo de conceitos gerais._</sub>  
+<sub> Este documento apresenta apenas um grupo de conceitos gerais.</sub>  
 
-### Ação:   
-Título de renda variável que representa a menor fração do capital de uma empresa.[dicionario-de-finanças](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
+### AÇÃO:   
+Título de renda variável que representa a menor fração do capital de uma empresa. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
 
-### ANA:
-Aviso de Negociação de Ações. Comprovante de operação de negociação de ações enviado pelas bolsas de valores ao investidor.     
+### AÇÃO GRATUITA
+Tipo de ação cuja subscrição não custa dinheiro. Isso ocorre, por exemplo, em um aumento do capital de uma organização que foi totalmente realizado por incorporação de reservas livres. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
 
-### Ativo:    
+### AJUSTE DIÁRIO
+É a diferença, positiva ou negativa, que será recebida ou paga pelos investidores com posição no mercado futuro. Esse valor é obtido pela comparação dos preços de ajuste de dois pregões consecutivos, ou entre o preço de ajuste e o preço do negócio a futuro realizado no dia. O valor do ajuste é calculado diariamente, após o encerramento das negociações do dia. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
+
+### ALUGUEL DE AÇÕES
+Alugar ou emprestar ações destina-se a investidores de longo prazo em títulos de empresas sólidas. Ao emprestar suas ações os aplicadores recebem, além dos proventos deliberados pela empresa (valorização, dividendos, bonificações e subscrições), uma taxa de remuneração pelo empréstimo. Os tomadores, geralmente administradores de carteiras, tomam ações emprestadas para ter uma garantia no caso de venda a descoberta ou quando o tomador acredita que o valor de uma ação vai cair. Se a expectativa estiver correta, vende-se o ativo emprestado e aplica-se o dinheiro. Mais tarde, recompra-se o ativo vendido e devolve-se ao doador, ganhando a diferença. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
+
+### ANA (Aviso de Negociação de Ações):
+Comprovante de operação de negociação de ações enviado pelas bolsas de valores ao investidor. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)       
+
+### ATIVO:    
 No contexto deste sistema, Ativo significa o mesmo que Ativo Financeiro.    
 
-### Ativo Financeiro:    
-Valor mobiliário que, geralmente, confere ao seu titular um crédito ou um direito de propriedade sobre a entidade emissora, tais como instrumentos de divida e ações.        
+### ATIVO FINANCEIRO:    
+Valor mobiliário que, geralmente, confere ao seu titular um crédito ou um direito de propriedade sobre a entidade emissora, tais como instrumentos de divida e ações. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)               
 
+### AUMENTO DE CAPITAL:
+Incorporação de reservas e/ou novos recursos ao capital da empresa via emissão de novas ações. Em geral, é realizado através de bonificação, elevação do valor nominal das ações e/ou direitos de subscrição pelos acionistas. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)     
+  
 ### BOLSA DE VALORES:
-Sociedade civil sem fins lucrativos e com funções de interesse público, tais como: manutenção de local físico ou de um sistema eletrônico de negociação, entre seus membros, de títulos e valores mobiliários; divulgação com velocidade, amplitude e detalhe das operações de compra e venda de títulos e valores mobiliários; preservação de alto padrão ético de negociação; fiscalização de seus membros, as sociedades corretoras de valores mobiliários, como órgão auxiliar da CVM; e preservação da autonomia de sua ampla esfera de responsabilidade.    
+Sociedade civil sem fins lucrativos e com funções de interesse público, tais como: manutenção de local físico ou de um sistema eletrônico de negociação, entre seus membros, de títulos e valores mobiliários; divulgação com velocidade, amplitude e detalhe das operações de compra e venda de títulos e valores mobiliários; preservação de alto padrão ético de negociação; fiscalização de seus membros, as sociedades corretoras de valores mobiliários, como órgão auxiliar da CVM; e preservação da autonomia de sua ampla esfera de responsabilidade. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
+
+### BONIFICAÇÃO EM AÇÕES:
+Ações emitidas por uma empresa em virtude do aumento de capital, realizado por incorporação de reservas e/ou de outros recursos, e distribuídas gratuitamente aos acionistas, na proporção da quantidade de ações que já possuem. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)   
 
 ### BOVESPA:
-Local onde se negociam ações. É o único centro de negociação de ações do Brasil e se destaca como a maior Bolsa de Valores da América Latina, concentrando cerca de 70% do volume de negócios da região. Além disso, atua também em renda fixa e é possui uma base tecnológica comparável à dos mercados mais desenvolvidos do mundo.   
+Local onde se negociam ações. É o único centro de negociação de ações do Brasil e se destaca como a maior Bolsa de Valores da América Latina, concentrando cerca de 70% do volume de negócios da região. Além disso, atua também em renda fixa e é possui uma base tecnológica comparável à dos mercados mais desenvolvidos do mundo. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)   
+
+### CALL:
+Ver definição de Opção de compra de ações. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)   
 
 ### CARTEIRA DE AÇÕES: 
-Conjunto de ações de diferentes empresas, de propriedade de pessoas físicas ou jurídicas.   
+Conjunto de ações de diferentes empresas, de propriedade de pessoas físicas ou jurídicas. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
+
+### CERTIFICADO DE DESDOBRO:
+Comprovante do desdobramento de um certificado de ações em vários outros. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
+
+### CISÃO:
+É o processo de transferência, por uma empresa, de parcelas de seu patrimônio a uma ou mais sociedades, já existentes ou constituídas para esse fim. Caso todo o seu patrimônio seja transferido, essa empresa será extinta. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
 
 ### CONTRATO A TERMO: 
-Tipo de contrato que estabelece que um determinado ativo será comprado e vendido no futuro, por um preço fixado no presente.  
+Tipo de contrato que estabelece que um determinado ativo será comprado e vendido no futuro, por um preço fixado no presente. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)        
 
 ### CONTRATO DE OPÇÃO:
-Tipo de contrato em que o investidor recebe o direito de comprar (opção de compra) ou vender (opção de venda) uma quantidade de um ativo, a um preço pré-estabelecido durante o período de validade da opção.   
+Tipo de contrato em que o investidor recebe o direito de comprar (opção de compra) ou vender (opção de venda) uma quantidade de um ativo, a um preço pré-estabelecido durante o período de validade da opção. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)       
 
 ### CORRETORA:
-Instituição auxiliar do sistema financeiro, que opera no mercado de capitais com títulos e valores mobiliários, em especial no mercado de ações. É a intermediária entre os investidores nas transações em bolsas de valores. Administra carteiras de ações, fundos mútuos e clubes de investimento, entre outras atribuições.   
+Instituição auxiliar do sistema financeiro, que opera no mercado de capitais com títulos e valores mobiliários, em especial no mercado de ações. É a intermediária entre os investidores nas transações em bolsas de valores. Administra carteiras de ações, fundos mútuos e clubes de investimento, entre outras atribuições. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)       
 
-### COTAÇÃO
-Preço registrado no ato da negociação com títulos em bolsa de valores.  
+### COTAÇÃO:
+Preço registrado no ato da negociação com títulos em bolsa de valores. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
 
-### CUSTÓDIA DE TÍTULOS
-Serviço de guarda de títulos e de exercício de direitos prestado aos investidores. 
+### CUSTÓDIA DE TÍTULOS:
+Serviço de guarda de títulos e de exercício de direitos prestado aos investidores. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)     
 
-### DARF
-Documento de Arrecadação da Receita Federal. Boleto com informações para pagamento de tributos e obrigações feredais.  
+### DARF(Documento de Arrecadação da Receita Federal):
+DARF é um documento que tem por finalidade recolher todos os impostos e contribuições recolhidos pela Secretaria da Receita Federal. Pode ser adquirido em qualquer papelaria ou através do site da Receita Federal [(http://www.receita.fazenda.gov.br)].  
 
-### DATA DE VENCIMENTO DA OPÇÃO
-O dia em que se extingue o direito de uma opção. A partir da data de vencimento extingue-se o direito do detentor exercer a compra ou venda da ação-objeto no mercado à vista. Há dois tipos de opções: a Americana (adotada no mercado brasileiro), na qual o detentor do direito pode exercê-lo até a data de vencimento; e a Européia, na qual o detentor do direito pode exercê-lo apenas na data do vencimento. Na Bovespa, a data de vencimento corresponde à quarta-feira mais próxima do dia 15 de todos os meses.  
+### DATA DE EXERCÍCIO DA OPÇÃO:
+Termo usado para determinar a data de registro em pregão da operação de compra ou de venda a vista das ações-objeto da opção. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
 
-### Day Trade
-Operação de compra e venda de um título dentro de um mesmo dia ou pregão.
+### DATA DE VENCIMENTO DA OPÇÃO:
+O dia em que se extingue o direito de uma opção. A partir da data de vencimento extingue-se o direito do detentor exercer a compra ou venda da ação-objeto no mercado à vista. Há dois tipos de opções: a Americana (adotada no mercado brasileiro), na qual o detentor do direito pode exercê-lo até a data de vencimento; e a Européia, na qual o detentor do direito pode exercê-lo apenas na data do vencimento. Na Bovespa, a data de vencimento corresponde à quarta-feira mais próxima do dia 15 de todos os meses. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
 
-### DERIVATIVOS
-São contratos de ativos financeiros cujos valores e características de negociação derivam de outros ativos que lhes servem como referência. É a operação do mercado financeiro em que o valor das transações deriva do comportamento futuro de outros mercados. Há três tipos de derivativos: futuros, opções e swaps.  
+### DAYTRADE:
+Termo usado no mercado acionário para determinar a combinação de operações de compra e de venda realizadas em um mesmo dia, dos mesmos ativos, na mesma quantidade, em um mesmo pregão, por uma mesma corretora. Dessa forma, o investidor permanece com a posição de investimento inalterada, porém realiza ganhos ou perdas com a operação. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
 
-### DESDOBRAMENTO   
-Método pelo qual a empresa aumenta a quantidade de ações dos sócios de forma proporcional, sem, no entanto, alterar o seu capital social. Esse mecanismo visa aumentar a quantidade de ações em circulação, reduzindo o preço e aumentando a liquidez. No mercado financeiro, também é conhecido por “split”.   
+### DERIVATIVOS:
+São contratos de ativos financeiros cujos valores e características de negociação derivam de outros ativos que lhes servem como referência. É a operação do mercado financeiro em que o valor das transações deriva do comportamento futuro de outros mercados. Há três tipos de derivativos: futuros, opções e swaps. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
 
-### DIVIDENDO   
-Valor distribuído aos acionistas, em dinheiro, na proporção da quantidade de ações possuídas. Normalmente, é resultado dos lucros obtidos por uma empresa, no exercício corrente ou em exercícios passados. O valor a ser pago pode ser fixado em função de parcela (%) do lucro líquido do exercício, parcela da geração de caixa livre, parcela do capital social ou um evento extraordinário. Pela Lei das S.A., deverá ser distribuído um dividendo mínimo de 25% do lucro líquido apurado em cada exercício.  
+### DESDOBRAMENTO:   
+Método pelo qual a empresa aumenta a quantidade de ações dos sócios de forma proporcional, sem, no entanto, alterar o seu capital social. Esse mecanismo visa aumentar a quantidade de ações em circulação, reduzindo o preço e aumentando a liquidez. No mercado financeiro, também é conhecido por “split”. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)       
 
-### EXERCÍCIO DE OPÇÕES   
-Operação pela qual o titular de uma operação exerce seu direito de comprar ou de vender o lote de ações-objeto, ao preço de exercício. Para as opções que são negociadas em bolsa, existem dadas pré-determinadas nas quais diversas séries de opções vencem, de forma que estas datas são conhecidas como datas de exercício de opções.  
+### DIVIDENDO:   
+Valor distribuído aos acionistas, em dinheiro, na proporção da quantidade de ações possuídas. Normalmente, é resultado dos lucros obtidos por uma empresa, no exercício corrente ou em exercícios passados. O valor a ser pago pode ser fixado em função de parcela (%) do lucro líquido do exercício, parcela da geração de caixa livre, parcela do capital social ou um evento extraordinário. Pela Lei das S.A., deverá ser distribuído um dividendo mínimo de 25% do lucro líquido apurado em cada exercício. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)      
 
-### HOME BROKER    
+### EMOLUMENTO:
+Taxa cobrada pela Bovespa/CBLC sobre as operações de compra e venda de ações. Incide sobre o valor negociado. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### ENCERRAMENTO DE POSIÇÃO
+Uma posição futura de compra ou de venda de um ativo pode ser encerrada antecipadamente se o investidor realizar uma operação inversa. Por exemplo, caso tenha opções de compra de um ativo, título ou valor mobiliário, o investidor assume uma posição de venda e antecipa o encerramento desse investimento. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### EXECUÇÃO DE ORDEM:
+Efetiva realização de uma ordem de compra ou venda de valores mobiliários. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### EXERCÍCIO DE OPÇÕES:   
+Operação pela qual o titular de uma operação exerce seu direito de comprar ou de vender o lote de ações-objeto, ao preço de exercício. Para as opções que são negociadas em bolsa, existem dadas pré-determinadas nas quais diversas séries de opções vencem, de forma que estas datas são conhecidas como datas de exercício de opções. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### FECHAMENTO DE POSIÇÃO:
+Operação pela qual o lançador de uma opção, através da compra em pregão de uma outra opção de mesma série, encerra suas posições ou parte delas. O mesmo ocorre quando o titular de uma opção vende suas opções adquiridas. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### FI (FUNDO DE INVESTIMENTO)
+Uma das formas mais conhecidas de aplicação financeira, que funciona como uma espécie de condomínio, sem limite máximo de participantes, administrado com o intuito de aplicar os recursos no mercado e maximizar o retorno para o investidor. O fundo de investimento é um patrimônio constituído por recursos financeiros aplicados pelos seus membros ou participantes. A gestão do seu patrimônio é sempre feita por outra entidade (banco, sociedade gestora de fundos de investimento), já que os fundos de investimento não possuem personalidade jurídica. Cada fundo possui uma política de investimento e composição de carteira que variam das mais conservadoras às mais arrojadas. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)    
+
+### FII (FUNDO DE INVESTIMENTO IMOBILIÁRIO)
+Fundo de investimento cuja carteira é composta por ativos relacionados ao mercado imobiliário. FIIs seguem legislação tributária específica que dispõe que seus rendimentos mensais provenientes do aluguel de seus ativos são isentos de tributação, desde que cumprida uma série de regras preestabelecidas. Os rendimentos provenientes da venda de cotas com ágio é tributado possui tribtação fixa de 20%.  
+
+### FILHOTE:
+Ação emitida por uma empresa decorrente do aumento de seu capital, realizado por incorporação de reservas, de lucros e/ou de outros recursos. Os filhotes são distribuídos gratuitamente aos acionistas, na proporção da quantidade de ações que estes já possuem. Termo também conhecido por bonificação em ações. [(dicionario-de-finanças)](https://www.rico.com.vc/aprenda/dicionario-de-financas)  
+
+### HOME BROKER:    
 Sistema de operações, criado em 1999, que permite a compra e a venda de ações pela internet, com acesso direto ao pregão eletrônico da Bovespa (Bolsa de Valores de São Paulo). O home broker é um moderno canal de relacionamento entre os investidores e as sociedades corretoras, que torna ainda mais fácil e ágil as negociações no mercado acionário.  
    
 ### INVESTIMENTO   
