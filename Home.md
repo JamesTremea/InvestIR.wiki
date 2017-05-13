@@ -2,12 +2,11 @@
 
 <sub>A system intended to help small investors to calculate incoming taxes related to trading stocks and its derivatives</sub>
 
-# DocumentaÁ„o do Sistema 
- - [Documento de Vis„o](./documento_visao) 
- - [Gloss·rio](./glossario)
- - [Regras de NegÛcio e Mensagens do Sistema](./regras_mensagens)
- - [Requisitos N„o Funcionais](./ReqNaoFuncionais)
+# Documenta√ß√£o do Sistema 
+ - [Documento de Vis√£o](./documento_visao) 
+ - [Gloss√°rio](./glossario)
+ - [Regras de Neg√≥cio e Mensagens do Sistema](./regras_mensagens)
+ - [Requisitos N√£o Funcionais](./ReqNaoFuncionais)
 
 # Diagramas
- - [Diagrama de CAso de Uso](./UC_InvestIR.svg)
- - [Diagrama de CAso de Uso](./UC_InvestIR.png)
+ - [Diagrama de Caso de Uso](./UC_InvestIR.png)
