@@ -1,23 +1,81 @@
 ﻿# Requisitos Não Funcionais
 
+### RNF001 - Padronização de Interface  
+ - **Categoria** - Lay Out
+ - **Prioridade** - Importante
+ - O sistema deve apresentar uma interface gráfica padronizada, baseada no template StartBootstrap SB Admin 2 ou outro equivalente. A janela será dividida em 4 partes: Uma barra superior com informações do Usuário logado, botão de logout e opções de exibição da tela; um menu de navegação entre as funcionalidades e busca por palavra à esquerda ocupando, no máximo, 25% da largura da tela; um rodapé com informação de copyright e versão do sistema; e uma janela ocupando o restante da tela, onde aparecerão as informações e formulários relacionados à funcionalidade selecionada.
+
+ 
+### RNF002 - Intuitividade  
+ - **Categoria** - Usabilidade
+ - **Prioridade** - Importante
+ - A interface deve ter um padrão intuitivo, similar ao utilizado pelo Windows e outros aplicativos de uso rotineiro. Os ícones, botões e mensagens devem ser de simples compreensão e devem possuir consistência tanto de conteúdo quanto de cor e posição relativa, tornando o aprendizado do sistema rápido e fácil. 
+
+### RNF003 - Padronização de Interface  
+ - **Categoria** - Usabilidade
+ - **Prioridade** - Importante
+ - Tabelas e listas que excedam a altura e/ou largura da janela deverão possuir barras de scroll lateral e/ou inferior para visualização do conteúdo não visível.
+ 
+### RNF004 - Segurança de dados    
+ - **Categoria** - Segurança  
+ - **Prioridade** - Importante
+ - Somente o Usuário terá acesso aos dados de sua carteira. O Administrador terá acesso apenas aos dados de contato e Login do Usuário, excetuando a senha, que somente será de conhecimento do Usuário.
+
+### RNF005 - Segurança do sistema   
+ - **Categoria** - Segurança  
+ - **Prioridade** - Importante  
+ - Somente Usuários cadastrados terão acesso ao sistema.  
+
+### RNF006 - Compatibilidade 
+ - **Categoria** - Suportabilidade
+ - **Prioridade** - 
+ - O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Internet Explorer() e Opera(v37).
+As versões citadas são as mínimas para compatibilidade com o Sistema.
+
+### RNF007 - Facilidade de navegação
+ - **Categoria** - Navegação 
+ - **Prioridade** - 
+ - As funcionalidades básicas deverão ser acessíveis em um ou, no máximo, dois cliques. Funcionalidades secundárias em até três cliques. Apenas funcionalidades que envolvam acesso a arquivos e diretórios do sistema podem exigir mais de 4 cliques do Usuário.
+
+### RNF008 -  
+ - **Categoria** - 
+ - **Prioridade** - 
+ -
+
+### RNF009 -  
+ - **Categoria** - 
+ - **Prioridade** - 
+ -
+
+### RNF010 -  
+ - **Categoria** - 
+ - **Prioridade** - 
+ -
+
+
 ## Usabilidade  
 <sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
-O sistema deve apresentar uma interface gráfica padronizada, com menus de fácil acesso às funcionalidades à esquerda da tela, autoexplicativos e  
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
-## Performance  
+DISPONIBILIDADE
+
+SEGURANÇA
+
+INTEROPERABILIDADE
+
+
+## Performance  DESEMPENHO
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 O tempo de resposta de chamada a uma página não deve ser superior a 6 segundos
 
-## Suportabilidade
+## Suportabilidade COMPATIBILIDADE
 <sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
-O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Safari e Opera(v37).
-As versões citadas são as mínimas para compatibilidade com o Sistema.
+
 
 ## Interfaces com Usuário
-<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
+<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub> 
 
 
 ## Padrão de Navegação e Leiaute  
