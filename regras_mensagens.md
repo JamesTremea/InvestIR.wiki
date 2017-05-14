@@ -23,14 +23,14 @@ Emissão de DARF.
 
 ### RNG003 - Cálculo de imposto - geral   
 Somente há tributação de IR quando há lucro na venda de ativos         
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)           
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)           
    
 
 <a name="rng004"/>  
 
 ### RNG004 - Data da tributação - geral
 A tributação será aplicada no vencimento de uma operação ou no momento do seu encerramento, isto é, quando se vende ativos que estão em carteira ou quando se compram ativos que foram vendidos a descoberto.
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)        
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)        
     
 
 <a name="rng005"/>  
@@ -39,27 +39,27 @@ A tributação será aplicada no vencimento de uma operação ou no momento do s
 O Imposto de Renda Retido na Fonte (IRRF) cobrado em todas as operações poderá ser descontado em qualquer operação que resulte em pagamento de imposto de renda, seja ela no mesmo mês ou em qualquer mês subsequente. 
 Caso haja IRRF residual acumulado no final de um ano fiscal, este pode ser restituído ou compensado na declaração de ajuste anual.         
 [(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)
-[(IN RFB 1585 - art 70)]-(http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
+[(IN RFB 1585 - art 70)](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
    
 <a name="rng006"/>  
 
 ### RNG006 - IR em operações normais (Operações à vista)   
 As operações de venda, no mercado normal, de Ações, Ouro ativo financeiro, Opções, mercado a termo e Futuros são tributadas em 15% sobre os lucros auferidos no mês.  
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
         
    
 <a name="rng007"/>  
 
 ### RNG007 - IR em operações intraday (Operações daytrade)   
 As operações de venda daytrade de Ações, Ouro ativo financeiro e Opções são tributadas em 20% sobre os lucros auferidos no mês.          
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
   
 <a name="rng008"/>  
 
 ### RNG008 - IR em operações com FII's
 Todas as operações de venda de FII's são tributadas em 20% sobre os lucros auferidos no mês.          
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
   
 <a name="rng009"/>  
@@ -67,7 +67,7 @@ Todas as operações de venda de FII's são tributadas em 20% sobre os lucros au
 ### RNG009 - Isenção em operações com ações   
 Pessoas físicas que realizarem vendas de ações que, somadas no mês, não ultrapassem o valor de R$ 20.000,00, ficam isentas de pagamento de imposto de renda, independente de ter auferido ou não lucro nessas vendas. 
 Essa isenção é apenas para operações normais de venda de ações. Operações daytrade não têm isenção, porém são contabilizadas para efeito de totalização das vendas no mês.   
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
   
 <a name="rng010"/>  
@@ -75,7 +75,7 @@ Essa isenção é apenas para operações normais de venda de ações. Operaçõ
 ### RNG010 - Isenção em operações com Ouro ativo financeiro   
 Pessoas físicas que realizarem vendas de Ouro ativo financeiro que, somadas no mês, não ultrapassem o valor de R$ 20.000,00, ficam isentas de pagamento de imposto de renda, independente de ter auferido ou não lucro nessas vendas. 
 Essa isenção é apenas para operações normais de venda de Ouro ativo financeiro. Operações daytrade não têm isenção, porém são contabilizadas para efeito de totalização das vendas no mês.   
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
 
 <a name="rng011"/>  
@@ -88,14 +88,14 @@ Para efeitos de isenção, a data considerada da venda de ativoas é a de Execu�
 
 ### RNG012 - Compensação de prejuízos passados/acumulados   
 Todo e qualquer prejuízo auferido em operações na bolsa poderá ser abatido dos lucros em operações no mesmo mês ou em meses futuros. 
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
 
 <a name="rng013"/>  
 
 ### RNG013 - Compensação de prejuízos passados/acumulados    
 Não é possível abater prejuízo futuro, ou seja, o prejuízo de um mês não pode ser abatido de impostos devidos em meses anteriores ao do prejuízo.    
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 
   
 <a name="rng014"/>  
@@ -108,21 +108,21 @@ Os prejuízos de operações normais só podem ser abatidos de impostos devidos 
 
 ### RNG015 - Abatimento de despesas
 As despesas efetivamente pagas constantes em notas de corretagem para a realização de operações de compra ou venda (corretagens, taxas de custódia etc.) podem ser consideradas na apuração do ganho líquido, sendo acrescidas ao preço de compra e deduzidas do preço de venda dos ativos ou contratos negociados.
-[(Perguntão IRPF)]-(https://www.receita.fazenda.gov.br/PessoaFisica/IRPF/2006/perguntas/AplicFinanRenFixaRenVariavel.htm)
+[(Perguntão IRPF)](https://www.receita.fazenda.gov.br/PessoaFisica/IRPF/2006/perguntas/AplicFinanRenFixaRenVariavel.htm)
 
   
 <a name="rng016"/>  
 
 ### RNG016 - Compensação de prejuízos passados/acumulados - FII's   
 Os prejuízos de operações com FII's só podem ser abatidos de impostos devidos de operações operações com FII's.
-[(IN RFB 1585)]-(http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
+[(IN RFB 1585)](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
 
 
   
 <a name="rng017"/>  
 
 ### RNG017 - Idade mínima do Usuário   
-Por se tratar de um sistema voltado para pessoas que operam ativos em bolsa, todo usuário do aplicativo deverá ter maioridade legal para poder efetuar seu cadastro no sistema.
+Por se tratar de um sistema voltado para pessoas que operam ativos em bolsa, todo usuário do aplicativo deverá ter atingido a maioridade legal (18 anos completos) para poder efetuar seu cadastro no sistema.
 
 
 <a name="rng018"/>  
@@ -156,8 +156,8 @@ Para executar a alteração, é necessário que seja informada a senha atual.
 <a name="rng021"/>  
 
 ### RNG021 - Esquecimento de Senha   
-O sistema deve disponibilizar a funcionalidade de reset da senha do usuário para uso em caso de esquecimento desta pelo usuário. Esta opção poderá ser executada pelo próprio usuário, na tela de Login do sistema, ou pelo Administrador, mediante solicitação do próprio usuário via e-mail.  
-A senha do usuário somente será resetada após o usuário confirmar essa solicitação através de uma mensagem enviada pelo próprio sistema para o seu e-mail pessoal.
+O sistema deve disponibilizar a funcionalidade de redefinição da senha do usuário para uso em caso de esquecimento desta pelo usuário. Esta opção poderá ser executada pelo próprio usuário, na tela de Login do sistema, ou pelo Administrador, mediante solicitação do próprio usuário via e-mail.  
+A senha do usuário somente será redefinida após o usuário confirmar essa solicitação através de uma mensagem enviada pelo próprio sistema para o seu e-mail pessoal.
 
 
 <a name="rng022"/>
