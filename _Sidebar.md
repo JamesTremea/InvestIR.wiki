@@ -6,3 +6,6 @@
 
 # Diagramas
  - [Diagrama de Caso de Uso](./UC_InvestIR.png)
+
+# Casos de Uso
+ - [CdU001 - Inserir Informações Iniciais da Carteira](./CdU001-InserirInformaçõesIniciaisdaCarteira)
