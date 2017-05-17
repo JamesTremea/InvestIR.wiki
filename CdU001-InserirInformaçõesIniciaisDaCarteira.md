@@ -23,11 +23,11 @@
 * P9. O ator insere o tipo, nome, quantidade e preço médio de todos os ativos que estavam na carteira do Usuário na data de referência, citada no passo P5, e clica em Salvar ([A3](#a3)).  
 * P10. O sistema salva as informações e o caso de uso se encerra.  
    
-## Fluxos Alternativos: 
+## Fluxos Alternativos:  
 <a name="a1"/>   
-A1. Usuário não deseja inserir dados da carteira no momento:
-* A1.1 No passo P3, o ator clica no botão Não.  
-* A1.2 O sistema fecha a janela de aviso, retorna à página anterior e encerra o caso de uso.
+A1. Usuário não deseja inserir dados da carteira no momento:  
+* A1.1 No passo P3, o ator clica no botão Não.   
+* A1.2 O sistema fecha a janela de aviso, retorna à página anterior e encerra o caso de uso.  
 
 <a name="a2"/>   
 A2. Não há crédito a registrar:  
@@ -46,11 +46,11 @@ E1. Data de referência inválida:
 * E1.1 No passo P5, o ator insere data posterior à atual.  
 * E1.2 O sistema alerta o ator de que a data inserida não pode ser posterior à atual [(MSG013)](./regras_mensagens/#msg013) e posiciona o cursor sobre o campo da data, realçando o mesmo com uma borda na cor vermelha [(RNG022)](./regras_mensagens/#rng022), [(RNG023)](./regras_mensagens/#rng023).  
 
-<a name="e2"/> 
-E2. Preço médio inválido:  
-* E2.1 No passo P9, o ator insere valor de preço médio do ativo igual ou menor que R$ 0,00 [(RNG024)](./regras_mensagens/#rng024).  
-* E2.2 O sistema exibe mensagem informando o erro [(MSG015)](./regras_mensagens/#msg015) e realça o(s) campo(s) que apresenta(m) erro [(RNG023)](./regras_mensagens/#rng023).
-* E2.3 O ator informa o(s) valor(es) correto(s) para o(s) ativo(s).
-* E2.4 O sistema retorna ao fluxo principal, no passo P9.
+<a name="e2"/>  
+E2. Preço médio inválido:   
+* E2.1 No passo P9, o ator insere valor de preço médio do ativo igual ou menor que R$ 0,00 [(RNG024)](./regras_mensagens/#rng024).   
+* E2.2 O sistema exibe mensagem informando o erro [(MSG015)](./regras_mensagens/#msg015) e realça o(s) campo(s) que apresenta(m) erro [(RNG023)](./regras_mensagens/#rng023).  
+* E2.3 O ator informa o(s) valor(es) correto(s) para o(s) ativo(s).  
+* E2.4 O sistema retorna ao fluxo principal, no passo P9.  
 
 
