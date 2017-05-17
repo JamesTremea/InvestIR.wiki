@@ -13,29 +13,44 @@
 ## Fluxo Principal de Eventos:  
 
 * P1. O ator seleciona a opção Informações da Carteira.  
-* P2. O sistema Exibe uma janela informativa alertando que a carteira do Usuário está vazia e pergunta se ele deseja incluir suas informações.  
-* P3. O ator clica no botão Sim.  
+* P2. O sistema Exibe uma janela informativa [(MSG014)](./regras_mensagens/#msg014) alertando que a carteira do Usuário ainda não foi criada e pergunta se ele deseja incluir suas informações.  
+* P3. O ator clica no botão Sim ([A1](#a1)).  
 * P4. O sistema exibe a janela de inserção de dados da carteira e posiciona o cursor no 1º campo (Data de referência).  
-* P5. O ator insere a data a que se referem as informações que ele irá inserir.  
-* P6. O sistema solicita a inserção dos dados de crédito acumulados.  
+* P5. O ator insere a data a que se referem as informações que ele irá inserir ([E1](#e1)).  
+* P6. O sistema solicita a inserção dos dados de crédito acumulados ([A2](#a2)).  
 * P7. O ator insere os valores acumulados de crédito de IRRF, Prejuízos em operações Normais, Daytrade e FII.  
 * P8. O sistema salva as informações inseridas e solicita a inserção das informações dos ativos em carteira.  
-* P9. O ator insere o tipo, nome, quantidade e preço médio de todos os ativos que estavam na carteira do Usuário na data de referência, citada no passo P5, e clica em Salvar.  
+* P9. O ator insere o tipo, nome, quantidade e preço médio de todos os ativos que estavam na carteira do Usuário na data de referência, citada no passo P5, e clica em Salvar ([A3](#a3)).  
 * P10. O sistema salva as informações e o caso de uso se encerra.  
    
-## Fluxos Alternativos:  
+## Fluxos Alternativos: 
+<a name="a1"/>   
+A1. Usuário não deseja inserir dados da carteira no momento:
+* A1.1 No passo P3, o ator clica no botão Não.  
+* A1.2 O sistema fecha a janela de aviso, retorna à página anterior e encerra o caso de uso.
 
-A1. Não há crédito a registrar:  
-* A1.1 No passo P7, o ator não informa algum dos valores de crédito.  
-* A1.2 O sistema registra o campo com valor R$0,00 e o caaso de uso retorna a partir do passo P8.  
+<a name="a2"/>   
+A2. Não há crédito a registrar:  
+* A2.1 No passo P7, o ator não informa algum dos valores de crédito.  
+* A2.2 O sistema registra o campo com valor R$0,00 e o caso de uso retorna a partir do passo P8.  
 
-A2. Não há Ativos a cadastrar na carteira:  
-* A2.1 No passo P9, o ator deixa os campos de inserção de ativos em branco e clica em Salvar.  
-* A2.2 O sistema salva a carteira sem nenhum ativo cadastrado e o caso de uso se encerra.  
+<a name="a3"/>  
+A3. Não há Ativos a cadastrar na carteira:  
+* A3.1 No passo P9, o ator deixa os campos de inserção de ativos em branco e clica em Salvar.  
+* A3.2 O sistema salva a carteira sem nenhum ativo cadastrado e o caso de uso se encerra.  
 
 ## Fluxos de Exceção:  
 
+<a name="e1"/> 
 E1. Data de referência inválida:  
 * E1.1 No passo P5, o ator insere data posterior à atual.  
-* E1.2 O sistema alerta o ator de que a data inserida não pode ser posterior à atual e posiciona o cursor sobre o campo da data, realçando o mesmo com uma borda na cor vermelha [(RNG022)](./regras_mensagens/#rng022).  
+* E1.2 O sistema alerta o ator de que a data inserida não pode ser posterior à atual [(MSG013)](./regras_mensagens/#msg013) e posiciona o cursor sobre o campo da data, realçando o mesmo com uma borda na cor vermelha [(RNG022)](./regras_mensagens/#rng022), [(RNG023)](./regras_mensagens/#rng023).  
+
+<a name="e2"/> 
+E2. Preço médio inválido:  
+* E2.1 No passo P9, o ator insere valor de preço médio do ativo igual ou menor que R$ 0,00 [(RNG024)](./regras_mensagens/#rng024).  
+* E2.2 O sistema exibe mensagem informando o erro [(MSG015)](./regras_mensagens/#msg015) e realça o(s) campo(s) que apresenta(m) erro [(RNG023)](./regras_mensagens/#rng023).
+* E2.3 O ator informa o(s) valor(es) correto(s) para o(s) ativo(s).
+* E2.4 O sistema retorna ao fluxo principal, no passo P9.
+
 

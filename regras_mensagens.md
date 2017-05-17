@@ -161,20 +161,20 @@ A senha do usuário somente será redefinida após o usuário confirmar essa sol
 
 <a name="rng022"/>
 
-### RNG022 - Informações Iniciais da Carteira
-As informações iniciais da carteira do Usuário não podem se referir a data posterior à de cadastro do Usuário no sistema.
+### RNG022 - Informações Iniciais da Carteira   
+As informações iniciais da carteira do Usuário não podem se referir a data posterior à de cadastro do Usuário no sistema.  
 
 
 <a name="rng023"/>
 
-### RNG023 - 
-
+### RNG023 - Realce de campo com dado inconsistente   
+Caso haja algum campo de inserção de dados cujo conteúdo seja inconsistente, o sistema deverá apresentar mensagem de alerta e realçar o referido campo com borda na cor vermelha e exibir um asterisco ao seu lado, também na cor vermelha.  
 
 
 <a name="rng024"/>
 
-### RNG024 - 
-
+### RNG024 - O preço médio de qualquer ativo em carteira tem que ser positivo  
+O preço médio de qualquer ativo não pode ser menor nem igual a R$ 0,00.  
 
 
 <a name="rng025"/>
@@ -295,19 +295,19 @@ Sua senha não está de acordo com os requisitos mínimos. Favor definir outra s
 <a name="msg013"/>    
 
 ### MSG013  
- 
+A data inicial da carteira não pode ser posterior à atual. [(RNG022)](#rng022) 
 
 
 <a name="msg014"/>    
 
 ### MSG014  
-
+A sua carteira ainda não foi criada. Deseja criá-la agora?   
 
 
 <a name="msg015"/>    
 
 ### MSG015  
-
+Preço médio do ativo não pode ser igual ou menor que R$ 0,00. Insira o valor correto.
 
 
 <a name="msg016"/>    

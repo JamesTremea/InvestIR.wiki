@@ -1,4 +1,4 @@
-# Welcome to the InvestIR wiki!
+﻿# Welcome to the InvestIR wiki!
 
 <sub>A system intended to help small investors to calculate incoming taxes related to trading stocks and its derivatives</sub>
 
@@ -10,3 +10,6 @@
 
 # Diagramas
  - [Diagrama de Caso de Uso](./UC_InvestIR.png)
+
+# Casos de Uso
+ - [CdU001 - Inserir Informações Iniciais da Carteira](./CdU001-InserirInformaçõesIniciaisdaCarteira)
