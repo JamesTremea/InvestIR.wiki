@@ -7,7 +7,6 @@
    
 ### RNG001 - Somente usuários cadastrados podem acessar o sistema.  
 Todo usuário precisa efetuar um cadastro básico com, pelo menos, seu Nome, Senha e e-mail para poder acessar o sistema.   
-
    
 <a name="rng002"/> 
 
@@ -162,8 +161,8 @@ A senha do usuário somente será redefinida após o usuário confirmar essa sol
 
 <a name="rng022"/>
 
-### RNG022 - 
-
+### RNG022 - Informações Iniciais da Carteira
+As informações iniciais da carteira do Usuário não podem se referir a data posterior à de cadastro do Usuário no sistema.
 
 
 <a name="rng023"/>
