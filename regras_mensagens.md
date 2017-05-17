@@ -22,9 +22,9 @@ Emissão de DARF.
 
 ### RNG003 - Cálculo de imposto - geral   
 Somente há tributação de IR quando há lucro na venda de ativos         
-[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)           
-   
-
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
+ 
+  
 <a name="rng004"/>  
 
 ### RNG004 - Data da tributação - geral
@@ -114,8 +114,7 @@ As despesas efetivamente pagas constantes em notas de corretagem para a realiza�
 
 ### RNG016 - Compensação de prejuízos passados/acumulados - FII's   
 Os prejuízos de operações com FII's só podem ser abatidos de impostos devidos de operações operações com FII's.
-[(IN RFB 1585)](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
-
+[(IN RFB 1585)](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)   
 
   
 <a name="rng017"/>  
@@ -229,7 +228,7 @@ Nome de usuário ou senha inválido, por favor tente novamente. (**Notificação
 <a name="msg002"/> 
 
 ### MSG002:  
-Não há ativos cadastrados em sua carteira. Deseja cadastrá-los agora? (**Notificação**)  
+Não há ativos cadastrados em sua carteira. Deseja salvá-la mesmo assim? (**Alerta**)  
 
 
 <a name="msg003"/>  
@@ -241,7 +240,7 @@ Você tem certeza que deseja excluir definitivamente o registro? (**Alerta**)
 <a name="msg004"/>  
 
 ### MSG004: 
-Confirma descartar as alterações? (**Notificação**)
+Confirma descartar as alterações? (**Notificação**)  
 
 
 <a name="msg005"/>  
@@ -253,25 +252,25 @@ Falha na conexão. Tente novamente mais tarde ou verifique a sua conexão com a 
 <a name="msg006"/>     
 
 ### MSG006:  
-Erro ao realizar a importação da nota (**Error**)
+Erro ao realizar a importação da nota (**Erro**)  
 
 
 <a name="msg007"/>    
 
 ### MSG007:  
-Nota de corretagem inserida com sucesso  (**Notificação**)
+Nota de corretagem inserida com sucesso  (**Notificação**)  
 
 
 <a name="msg008"/>    
 
 ### MSG008:  
-Nota de corretagem importada com sucesso  (**Notificação**)
+Nota de corretagem importada com sucesso  (**Notificação**)  
 
 
 <a name="msg009"/>    
 
 ### MSG009:  
-O imposto devido relativo ao mês de mmm/yy é de R$ xxx,xx com vencimento em dd/mm/yy. (**Notificação**)   
+O imposto devido relativo ao mês de mmm/yy é de R$ xxx,xx com vencimento em dd/mm/yy. (**Notificação**)     
 
 
 <a name="msg010"/>    
@@ -301,13 +300,13 @@ A data inicial da carteira não pode ser posterior à atual. [(RNG022)](#rng022)
 <a name="msg014"/>    
 
 ### MSG014  
-A sua carteira ainda não foi criada. Deseja criá-la agora?   
+A sua carteira ainda não foi criada. Deseja criá-la agora? (**Notificação**)     
 
 
 <a name="msg015"/>    
 
 ### MSG015  
-Preço médio do ativo não pode ser igual ou menor que R$ 0,00. Insira o valor correto.
+Preço médio do ativo não pode ser igual ou menor que R$ 0,00. Insira o valor correto. (**Erro**)  
 
 
 <a name="msg016"/>    
