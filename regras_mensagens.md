@@ -37,7 +37,7 @@ A tributação será aplicada no vencimento de uma operação ou no momento do s
 ### RNG005 - IRRF  
 O Imposto de Renda Retido na Fonte (IRRF) cobrado em todas as operações poderá ser descontado em qualquer operação que resulte em pagamento de imposto de renda, seja ela no mesmo mês ou em qualquer mês subsequente. 
 Caso haja IRRF residual acumulado no final de um ano fiscal, este pode ser restituído ou compensado na declaração de ajuste anual.         
-[(RIR/1999 - Regulamento do Imposto de Renda)]-(http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)
+[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
 [(IN RFB 1585 - art 70)](http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&idAto=67494#1564214)
    
 <a name="rng006"/>  
@@ -133,16 +133,16 @@ O administrador não poderá ter acesso às carteiras nem às informações pess
 <a name="rng019"/>  
 
 ### RNG019 - Senha   
-O Próprio usuário deverá definir a sua senha de acesso que deverá possuir as seguintes características:
-Mínimo de 6 e máximo de 20 caracteres;
-Pelo menos 1 algarismo numérico;
-Pelo menos 1 letra minúscula;
-Pelo menos 1 letra maiúscula;
-No máximo 3 caracteres repetidos em quaisquer posições;
-Não pode conter, na íntegra, o CPF nem a data de nascimento do usuário;
-Não pode ser o nome nem o sobrenome do usuário;
-Não pode conter mais de 3 números ou letras em sequência crescente o descrescente;
-Pode conter os seguintes caracteres, além dos já citados: !@#$%&*/\§çÇ+-_=¢£ 
+O Próprio usuário deverá definir a sua senha de acesso que deverá possuir as seguintes características:   
+Mínimo de 6 e máximo de 20 caracteres;   
+Pelo menos 1 algarismo numérico;   
+Pelo menos 1 letra minúscula;   
+Pelo menos 1 letra maiúscula;   
+No máximo 3 caracteres repetidos em quaisquer posições;   
+Não pode conter, na íntegra, o CPF nem a data de nascimento do usuário;    
+Não pode ser o nome nem o sobrenome do usuário;   
+Não pode conter mais de 3 números ou letras em sequência crescente o descrescente;   
+Pode conter os seguintes caracteres, além dos já citados: !@#$%&*/\§çÇ+-_=¢£  
 
 
 <a name="rng020"/>  
