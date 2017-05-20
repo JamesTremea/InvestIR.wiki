@@ -4,7 +4,6 @@
  - **Categoria** - Lay Out
  - **Prioridade** - Importante
  - O sistema deve apresentar uma interface gráfica padronizada, baseada no template StartBootstrap SB Admin 2 ou outro equivalente. A janela será dividida em 4 partes: Uma barra superior com informações do Usuário logado, botão de logout e opções de exibição da tela; um menu de navegação entre as funcionalidades e busca por palavra à esquerda ocupando, no máximo, 25% da largura da tela; um rodapé com informação de copyright e versão do sistema; e uma janela ocupando o restante da tela, onde aparecerão as informações e formulários relacionados à funcionalidade selecionada.
-
  
 ### RNF002 - Intuitividade  
  - **Categoria** - Usabilidade
@@ -28,8 +27,8 @@
 
 ### RNF006 - Compatibilidade 
  - **Categoria** - Suportabilidade
- - **Prioridade** - 
- - O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Internet Explorer() e Opera(v37).
+ - **Prioridade** - Importante
+ - O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Internet Explorer 8.
 As versões citadas são as mínimas para compatibilidade com o Sistema.
 
 ### RNF007 - Facilidade de navegação
@@ -37,15 +36,45 @@ As versões citadas são as mínimas para compatibilidade com o Sistema.
  - **Prioridade** - 
  - As funcionalidades básicas deverão ser acessíveis em um ou, no máximo, dois cliques. Funcionalidades secundárias em até três cliques. Apenas funcionalidades que envolvam acesso a arquivos e diretórios do sistema podem exigir mais de 4 cliques do Usuário.
 
-### RNF008 -  
- - **Categoria** - 
- - **Prioridade** - 
- -
+### RNF008 - Idade Mínima 
+ - **Categoria** - Legal
+ - **Prioridade** - Importante
+ - Para poder se cadastrar no sistema, o Usuário deve ter  tenham atingido a maioridade legal.
 
-### RNF009 -  
- - **Categoria** - 
- - **Prioridade** - 
- -
+### RNF009 - EULA (End User Legal Agreement) 
+ - **Categoria** - Licenciamento
+ - **Prioridade** - Importante
+ - O Usuário não poderá, em nenhuma hipótese, copiar, alterar ou fazer engenharia reversa do sistema nem desbloquear funcionalidades do sistema que não tenham sido expressamente autorizadas.   
+O Usuário se compromete a zelar pela confidencialidade de sua senha, não fornecendo a mesma para terceiros sob pena de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor.
+O Usuário se compromete a não invadir, não tentar invadir, não facilitar nem fomentar tentativas de invasão do sistema através de quaisquer meios, bem como se compromete a acessar apenas a(s) conta(s) registradas em seu próprio nome, sob pena de de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor, além de estar sujeito às sanções previstas em lei para crimes cibernéticos.
+O Fornecedor não se responsabiliza por quaisquer prejuízos ou danos que por ventura venham a ocorrer por descumprimento das normas aqui estabelecidas por parte do Usuário.
+O Usuário que se sentir prejudicado com o produto poderá pedir ressarcimento dos valores pagos ao Fornecedor, que o fará assim que comprovado ou prejuízo alegado pelo Usuário. 
+O Usuário que se sentir descontente com o produto poderá pedir ressarcimento dos valores pagos ao Fornecedor, que o fará assim que confirmada, pelo Usuário, a falta de interesse em manter seu cadastro no sistema. Uma vez indenizado o Usuário, seu cadastro será cancelado, perdendo este o acessso ao sistema. 
+Em nenhuma hipótese a indenização terá valor superior ao pago pelo Usuário ao Fornecedor.
+
+A seguinte licença se refere à interface gráfica da aplicação:
+The MIT License (MIT)
+
+Copyright (c) 2013-2017 Blackrock Digital LLC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
 
 ### RNF010 -  
  - **Categoria** - 
@@ -102,44 +131,14 @@ O envio de mensagens se dará através do protocolo POP3/SMTP para o email do Us
 
 ## Interfaces de Comunicação
 <sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
-O Sistema 
 
 
 ## Licenciamento
-<sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
+<sub> Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir. </sub>  
+
 
 ## Legal
 <sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
-O Usuário não poderá, em nenhuma hipótese, copiar, alterar ou fazer engenharia reversa do sistema nem desbloquear funcionalidades do sistema que não tenham sido expressamente autorizadas.   
-O Usuário se compromete a zelar pela confidencialidade de sua senha, não fornecendo a mesma para terceiros sob pena de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor.
-O Usuário se compromete a não invadir nem tentar invadir o sistema através de quaisquer meios, bem como se compromete a acessar apenas a(s) conta(s) registradas em seu próprio nome, sob pena de de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor, além de estar sujeito às penas previstas em lei para crimes cibernéticos.
-O Fornecedor não se responsabiliza por quaisquer prejuízos ou danos que por ventura venham a ocorrer por descumprimento das normas aqui estabelecidas por parte do Usuário.
-O Usuário que se sentir prejudicado com o produto poderá pedir ressarcimento dos valores pagos ao Fornecedor, que o fará assim que comprovado ou prejuízo alegado pelo Usuário. 
-O Usuário que se sentir descontente com o produto poderá pedir ressarcimento dos valores pagos ao Fornecedor, que o fará assim que confirmada, pelo Usuário, a falta de interesse em manter seu cadastro no sistema. Uma vez indenizado o Usuário, seu cadastro será cancelado, perdendo este o acessso ao sistema. 
-Em nenhuma hipótese a indenização terá valor superior ao pago pelo Usuário ao Fornecedor.
-
-A seguinte licença se refere à interface gráfica da aplicação:
-The MIT License (MIT)
-
-Copyright (c) 2013-2017 Blackrock Digital LLC
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
 
 
 ## Padrões

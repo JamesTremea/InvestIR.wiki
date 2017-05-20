@@ -21,15 +21,14 @@ Emissão de DARF.
 <a name="rng003"/>  
 
 ### RNG003 - Cálculo de imposto - geral   
-Somente há tributação de IR quando há lucro na venda de ativos         
+Somente há tributação de IR quando há lucro na venda de ativos.        
 [(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)   
  
   
 <a name="rng004"/>  
 
 ### RNG004 - Data da tributação - geral
-A tributação será aplicada no vencimento de uma operação ou no momento do seu encerramento, isto é, quando se vende ativos que estão em carteira ou quando se compram ativos que foram vendidos a descoberto.
-[(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)        
+A tributação será aplicada no vencimento de uma operação ou no momento do seu encerramento, isto é, quando se vende ativos que estão em carteira ou quando se compram ativos que foram vendidos a descoberto. A data considerada para a tributação é a de Liquidação da operação. [(RIR/1999 - Regulamento do Imposto de Renda)](http://www.planalto.gov.br/ccivil_03/decreto/d3000.htm)        
     
 
 <a name="rng005"/>  
@@ -80,7 +79,7 @@ Essa isenção é apenas para operações normais de venda de Ouro ativo finance
 <a name="rng011"/>  
 
 ### RNG011 - Isenção em operações com Ações ou Ouro ativo financeiro   
-Para efeitos de isenção, a data considerada da venda de ativoas é a de Execução da operação
+Para efeitos de isenção, a data considerada da venda de ativos é a de Execução da operação
 
   
 <a name="rng012"/>  
@@ -161,7 +160,7 @@ A senha do usuário somente será redefinida após o usuário confirmar essa sol
 <a name="rng022"/>
 
 ### RNG022 - Informações Iniciais da Carteira   
-As informações iniciais da carteira do Usuário não podem se referir a data posterior à de cadastro do Usuário no sistema.  
+As informações iniciais da carteira do Usuário não podem se referir a data posterior à de cadastro do Usuário no sistema. [(MSG013)](#msg013)  
 
 
 <a name="rng023"/>
@@ -173,20 +172,19 @@ Caso haja algum campo de inserção de dados cujo conteúdo seja inconsistente, 
 <a name="rng024"/>
 
 ### RNG024 - O preço médio de qualquer ativo em carteira tem que ser positivo  
-O preço médio de qualquer ativo não pode ser menor nem igual a R$ 0,00.  
+O preço médio de qualquer ativo não pode ser menor nem igual a R$ 0,00. [(MSG015)](#msg015)     
 
 
 <a name="rng025"/>
 
-### RNG025 - 
-
+### RNG025 - Crédito de IRRF ou Prejuízos Acumulados  
+O valor do crédito de IRRF ou dos Prejuízos Acumulados não podem ser negativos. Caso estes não sejam informados na hora da criação da carteira, o sistema os considerará iguais a R$ 0,00.  
 
 
 <a name="rng026"/>
 
-### RNG026 - 
-
-
+### RNG026 - Confirmar criação de carteira vazia
+Caso a carteira, no momento de sua criação, não possua nenhum ativo, o sistema deverá solicitar confirmação antes de salvá-la [(MSG002)](#msg002).
 
 <a name="rng027"/>
 
@@ -258,7 +256,7 @@ Erro ao realizar a importação da nota (**Erro**)
 <a name="msg007"/>    
 
 ### MSG007:  
-Nota de corretagem inserida com sucesso  (**Notificação**)  
+{xxxxxx} inserida com sucesso  (**Notificação**)  
 
 
 <a name="msg008"/>    

@@ -80,7 +80,7 @@ Encaminha mensagens não críticas, sejam elas relacionadas ao sistema ou de pat
  - **Benefício**: Crítico 
  - **Funcionalidades**:  
     1. Inclusão inicial dos dados da carteira  
-       - O Usuário insere  as informações de sua carteira de investimentos bem como seu crédito acumulado de IRRF e seus saldos credores em FIIs, operações Normais e Daytrade, caso existam.
+       - O Usuário insere as informações de sua carteira de investimentos bem como seu crédito acumulado de IRRF e seus saldos credores em FIIs, operações Normais e Daytrade, caso existam.
     2. Inclusão de notas de corretagem manualmente 
        - O Usuário insere, de forma manual, os dados das notas de corretagem das operações realizadas em bolsa.  
     3. Inclusão de notas de corretagem de forma automatizada 
@@ -146,7 +146,7 @@ Impressora laser ou jato de tinta - opcional;
 
 
 ## 7. Restrições  
-Sistema será suportado pelos navegadores Firefox, Chrome, Opera e Internet Explorer 8.
+Sistema será suportado pelos navegadores Firefox, Chrome e Internet Explorer 8.
 
 Sistema necessita da Jre 1.8 para realizar o deploy em ambiente de produção.
 
