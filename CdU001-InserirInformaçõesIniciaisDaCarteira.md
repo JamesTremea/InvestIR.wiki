@@ -15,8 +15,9 @@
 * P1. O ator seleciona a opção Informações da Carteira.  
 * P2. O sistema Exibe uma janela informativa [(MSG014)](./regras_mensagens/#msg014) alertando que a carteira do Usuário ainda não foi criada e pergunta se ele deseja incluir suas informações.  
 * P3. O ator clica no botão Sim ([A1](#a1)).  
-* P4. O sistema exibe a janela de inserção de dados da carteira e posiciona o cursor no 1º campo (Data de referência).  
-* P5. O ator insere a data a que se referem as informações que ele irá inserir ([E1](#e1)).  
+* P4. O sistema exibe a janela de inserção de dados da carteira e posiciona o cursor no 1º campo (Data de referência).
+[(IV001)](https://investir.herokuapp.com/prototipo/templates/carteira.html).     
+* P5. O ator digita a data a que se referem as informações que ele irá inserir ([E1](#e1)).  
 * P6. O sistema solicita a inserção dos dados de crédito acumulados ([A2](#a2)).  
 * P7. O ator insere os valores acumulados de crédito de IRRF, Prejuízos em operações Normais, Daytrade e FII.  
 * P8. O sistema salva as informações inseridas e solicita a inserção das informações dos ativos em carteira.  

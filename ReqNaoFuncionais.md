@@ -1,50 +1,60 @@
 ﻿# Requisitos Não Funcionais
 
-### RNF001 - Padronização de Interface  
- - **Categoria** - Lay Out
- - **Prioridade** - Importante
- - O sistema deve apresentar uma interface gráfica padronizada, baseada no template StartBootstrap SB Admin 2 ou outro equivalente. A janela será dividida em 4 partes: Uma barra superior com informações do Usuário logado, botão de logout e opções de exibição da tela; um menu de navegação entre as funcionalidades e busca por palavra à esquerda ocupando, no máximo, 25% da largura da tela; um rodapé com informação de copyright e versão do sistema; e uma janela ocupando o restante da tela, onde aparecerão as informações e formulários relacionados à funcionalidade selecionada.
+
+## 1. Usabilidade
  
-### RNF002 - Intuitividade  
- - **Categoria** - Usabilidade
- - **Prioridade** - Importante
- - A interface deve ter um padrão intuitivo, similar ao utilizado pelo Windows e outros aplicativos de uso rotineiro. Os ícones, botões e mensagens devem ser de simples compreensão e devem possuir consistência tanto de conteúdo quanto de cor e posição relativa, tornando o aprendizado do sistema rápido e fácil. 
+### 1.1 (RNF001) - Intuitividade  
+- A interface deve ter um padrão intuitivo, similar ao utilizado pelo Windows e outros aplicativos de uso rotineiro. Os ícones, botões e mensagens devem ser de simples compreensão.   
 
-### RNF003 - Padronização de Interface  
- - **Categoria** - Usabilidade
- - **Prioridade** - Importante
- - Tabelas e listas que excedam a altura e/ou largura da janela deverão possuir barras de scroll lateral e/ou inferior para visualização do conteúdo não visível.
- 
-### RNF004 - Segurança de dados    
- - **Categoria** - Segurança  
- - **Prioridade** - Importante
- - Somente o Usuário terá acesso aos dados de sua carteira. O Administrador terá acesso apenas aos dados de contato e Login do Usuário, excetuando a senha, que somente será de conhecimento do Usuário.
+### 1.2 (RNF002) - Consistência  
+- Os ícones, botões e mensagens devem  possuir consistência tanto de conteúdo quanto de cor e posição relativa, tornando o aprendizado do sistema rápido e fácil. Comandos semelhantes devem produzir efeitos semelhantes.   
 
-### RNF005 - Segurança do sistema   
- - **Categoria** - Segurança  
- - **Prioridade** - Importante  
- - Somente Usuários cadastrados terão acesso ao sistema.  
+### 1.3 (RNF003) - Visibilidade  
+- Tabelas e listas que excedam a altura e/ou largura da janela deverão possuir barras de scroll lateral e/ou inferior para visualização do conteúdo não visível.  
 
-### RNF006 - Compatibilidade 
- - **Categoria** - Suportabilidade
- - **Prioridade** - Importante
- - O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Internet Explorer 8.
+### 1.4 (RNF012) - Internacionalização
+- O sistema deverá ter versões em Português(BR) e Inglês.
+
+
+## 2. - Segurança   
+
+### 2.1 (RNF004) - Senhas e acesso    
+- O sistema deve ter autenticação e autorização de acesso através de senhas armazenadas com uso de criptografia. Será usado o sistema Spring Security de autenticação.
+
+### 2.2 (RNF005) - Acesso aos dados   
+- Somente o Usuário terá acesso aos dados de sua carteira. O Administrador terá acesso apenas aos dados de contato e Login do Usuário, excetuando a senha, que somente será de conhecimento do Usuário.
+
+
+## 3. Padrão de Navegação e Lay Out   
+
+### 3.1 (RNF006) - Lay Out geral   
+- O sistema deve apresentar uma interface gráfica padronizada, baseada no template StartBootstrap SB Admin 2 ou outro equivalente. A janela será dividida em 3 partes: Uma barra superior com informações do Usuário logado, botão de logout e opções de exibição da tela; um menu de navegação entre as funcionalidades e busca por palavra à esquerda ocupando, no máximo, 25% da largura da tela; e uma janela ocupando o restante da tela, onde aparecerão as informações e formulários relacionados à funcionalidade selecionada.
+
+### 3.2 (RNF007) - Facilidade de uso 
+- As funcionalidades básicas deverão ser acessíveis em um ou, no máximo, dois cliques. Funcionalidades secundárias em até três cliques. Apenas funcionalidades que envolvam acesso a arquivos e diretórios do sistema podem exigir mais de 4 cliques do Usuário.
+
+
+## 4. Interfaces com Usuário 
+
+### 4.1 (RNF008) -   
+- A interface gráfica do sistema deverá ser padronizada, com possibilidade de utilização em dispositivos com telas de tamanhos variados bem como a sua orientação (Retrato ou Paisagem) sem perda de informação. Para melhor apresentação, sugere-se utilizar tela com largura mínima de 768 pixels, embora o sistema também funcione em telas menores.
+Toda a inserção manual de informação por parte do Usuário se dará através de formulários específicos, com informações de preenchimento e restrições dos campos disponíveis na Ajuda do Sistema.
+
+
+## 5. Suportabilidade  
+
+### 5.1 (RNF009) - Compatibilidade 
+- O Sistema deverá funcionar nos principais navegadores tais como: Mozilla(v52), Chrome(v56), Internet Explorer 8.
 As versões citadas são as mínimas para compatibilidade com o Sistema.
 
-### RNF007 - Facilidade de navegação
- - **Categoria** - Navegação 
- - **Prioridade** - 
- - As funcionalidades básicas deverão ser acessíveis em um ou, no máximo, dois cliques. Funcionalidades secundárias em até três cliques. Apenas funcionalidades que envolvam acesso a arquivos e diretórios do sistema podem exigir mais de 4 cliques do Usuário.
 
-### RNF008 - Idade Mínima 
- - **Categoria** - Legal
- - **Prioridade** - Importante
- - Para poder se cadastrar no sistema, o Usuário deve ter  tenham atingido a maioridade legal.
+## 6. Legal   
 
-### RNF009 - EULA (End User Legal Agreement) 
- - **Categoria** - Licenciamento
- - **Prioridade** - Importante
- - O Usuário não poderá, em nenhuma hipótese, copiar, alterar ou fazer engenharia reversa do sistema nem desbloquear funcionalidades do sistema que não tenham sido expressamente autorizadas.   
+### 6.1 (RNF010) - Idade Mínima 
+- Para poder se cadastrar no sistema, o Usuário deve ter atingido a maioridade legal, ou seja, 18 anos ou mais.
+
+### 6.2 (RNF011) - Licenciamento    
+- O Usuário não poderá, em nenhuma hipótese, copiar, alterar ou fazer engenharia reversa do sistema nem desbloquear funcionalidades do sistema que não tenham sido expressamente autorizadas.   
 O Usuário se compromete a zelar pela confidencialidade de sua senha, não fornecendo a mesma para terceiros sob pena de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor.
 O Usuário se compromete a não invadir, não tentar invadir, não facilitar nem fomentar tentativas de invasão do sistema através de quaisquer meios, bem como se compromete a acessar apenas a(s) conta(s) registradas em seu próprio nome, sob pena de de ter sua licença de uso cancelada sem direito a reembolso ou indenização de qualquer tipo por parte do fornecedor, além de estar sujeito às sanções previstas em lei para crimes cibernéticos.
 O Fornecedor não se responsabiliza por quaisquer prejuízos ou danos que por ventura venham a ocorrer por descumprimento das normas aqui estabelecidas por parte do Usuário.
@@ -76,76 +86,16 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
-### RNF010 -  
- - **Categoria** - 
- - **Prioridade** - 
- -
+## 7. Desempenho
+
+### (RNF013) - Tempo de resposta
+- O tempo de resposta de chamada a uma página não deve ser superior a 5 segundos.
 
 
-## Usabilidade  
-<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
+## 8. Interfaces com Sistemas Externos
 
-## Confiabilidade
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-
-DISPONIBILIDADE
-
-SEGURANÇA
-
-INTEROPERABILIDADE
-
-
-## Performance  DESEMPENHO
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-O tempo de resposta de chamada a uma página não deve ser superior a 6 segundos
-
-## Suportabilidade COMPATIBILIDADE
-<sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
-
-
-## Interfaces com Usuário
-<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub> 
-
-
-## Padrão de Navegação e Leiaute  
-<sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
-Ao lado esquerdo da tela haverá um menu de acesso às funcionalidades principais e submenus para acesso às funcionalidades secundárias.  
-No cabeçalho estarão informações básicas do usuário assim como um botão de Logout.  
-Na área principal aparecerão informações relacionadas à funcionalidade selecionada pelo Usuário.   
-
-
-## Consistência das Interfaces com Usuário
-<sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub> 
-A interface gráfica do sistema deverá ser padronizada, com possibilidade de utilização em dispositivos com telas de tamanhos variados bem como a sua orientação (Retrato ou Paisagem) sem perda de informação. Para melhor apresentação, sugere-se utilizar tela com largura mínima de 768 pixels, embora o sistema também funcione em telas menores.
-Toda a inserção manual de informação por parte do Usuário se dará através de formulários específicos, com informações de preenchimento e restrições dos campos disponíveis na Ajuda do Sistema.
-
-
-## Interfaces com Sistemas Externos
-<sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
-A comunicação com o servidor do sistema se dará através da Internet, protocolo TCP/IP padrão, acesso normal através da porta de comunicação 80, com velocidade mínima de download de 1 Mbps e upload mínimo de 360 kbps.
+### (RNF014) - Comunicação e rede  
+- A comunicação com o servidor do sistema se dará através da Internet, protocolo TCP/IP padrão, acesso normal através da porta de comunicação 80, com velocidade mínima de download de 1 Mbps e upload mínimo de 360 kbps.
 O envio de mensagens se dará através do protocolo POP3/SMTP para o email do Usuário.
 
-
-## Interfaces de Hardware
-<sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
-
-## Interfaces de Comunicação
-<sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
-
-
-## Licenciamento
-<sub> Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir. </sub>  
-
-
-## Legal
-<sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
-
-
-## Padrões
-<sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
-O sistema deverá ter versões em Português(BR) e Inglês.
-
- 
-## Documentação do sistema
-<sub> _Defina aqui os requisitos para a documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades, etc. Defina o que é esperado de documentação e quem será responsável por cria-la._ </sub>  
 
