@@ -5,7 +5,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 # Diagramas
- - [Diagrama de Caso de Uso](./UC_InvestIR.png)
+ - [Modelo Astah](../documentos/Modelagem_InvestIR.asta)
 
 # Casos de Uso
  - [CdU001 - Inserir Informações Iniciais da Carteira](./CdU001-InserirInformaçõesIniciaisdaCarteira)

@@ -1,6 +1,6 @@
 ﻿# CdU001 - Inserir Informações Iniciais da Carteira  
 
-**Resumo**: Este caso de uso tem como objetivo inserir as informações iniciais da carteira do Usuário.  
+**Resumo**: Este caso de uso tem como objetivo permitir ao Usuário inserir as informações iniciais da carteira do Usuário, tais como seu crédito de IRRF, seus prejuízos acumulados em operações Normais, Daytrade e com FII's. Também é nesse momento que o Usuário insere todos os ativos que ele possui em carteira na data de sua criação.  
 
 **Tipo**: Concreto  
  
@@ -13,36 +13,37 @@
 ## Fluxo Principal de Eventos:  
 
 * P1. O ator seleciona a opção Informações da Carteira.  
-* P2. O sistema Exibe uma janela informativa [(MSG014)](./regras_mensagens/#msg014) alertando que a carteira do Usuário ainda não foi criada e pergunta se ele deseja incluir suas informações.  
-* P3. O ator clica no botão Sim ([A1](#a1)).  
-* P4. O sistema exibe a janela de inserção de dados da carteira e posiciona o cursor no 1º campo (Data de referência).
-[(IV001)](https://investir.herokuapp.com/prototipo/templates/carteira.html).     
-* P5. O ator digita a data a que se referem as informações que ele irá inserir ([E1](#e1)).  
-* P6. O sistema solicita a inserção dos dados de crédito acumulados ([A2](#a2)).  
-* P7. O ator insere os valores acumulados de crédito de IRRF, Prejuízos em operações Normais, Daytrade e FII.  
+* P2. O sistema Exibe uma janela informativa [(MSG014)](./regras_mensagens/#msg014) alertando que a carteira do Usuário ainda não foi criada e pergunta se ele deseja criar sua carteira.  
+* P3. O ator confirma a criação ([A1](#a1)).  
+* P4. O sistema exibe o formulário de inserção de dados na carteira [(IV001)](https://investir.herokuapp.com/prototipo/templates/carteira.html).     
+* P5. O ator insere a data a que se referem as informações que ele irá fornecer ([E1](#e1)).  
+* P6. O sistema solicita a inserção dos dados de crédito acumulado de IRRF e prejuízos acumulados em operações Normais, Daytrade e com FII's. ([A2](#a2)).  
+* P7. O ator insere os valores acumulados de crédito de IRRF, Prejuízos em operações Normais, Daytrade e FII [(RNG025)](./regras_mensagens/#rng025).  
 * P8. O sistema salva as informações inseridas e solicita a inserção das informações dos ativos em carteira.  
-* P9. O ator insere o tipo, nome, quantidade e preço médio de todos os ativos que estavam na carteira do Usuário na data de referência, citada no passo P5, e clica em Salvar ([A3](#a3)).  
-* P10. O sistema salva as informações e o caso de uso se encerra.  
+* P9. Para cada Ativo em carteira, na data de referência citada no passo P5, o Ator insere o tipo, nome, quantidade e preço médio e clica em Salvar ([A3](#a3)).  
+* P10. Para cada Ativo inserido, o sistema confirma a inserção do Ativo na carteira.   
+* P11. O ator seleciona Salvar a carteira.  
+* P12. O sistema salva as informações e o caso de uso se encerra.  
    
 ## Fluxos Alternativos:  
 <a name="a1"/>  
   
 ### A1. Usuário não deseja inserir dados da carteira no momento:  
-* A1.1 No passo P3, o ator clica no botão Não.   
+* A1.1 No passo P3, o ator não confirma a inclusão.   
 * A1.2 O sistema fecha a janela de aviso, retorna à página anterior e encerra o caso de uso.  
 
 <a name="a2"/>   
  
 ### A2. Não há crédito a registrar:  
 * A2.1 No passo P7, o ator não informa algum dos valores de crédito.  
-* A2.2 O sistema registra o campo com valor R$0,00 e o caso de uso retorna a partir do passo P8.  
+* A2.2 O sistema registra o(s) campo(s) com valor R$0,00 e o caso de uso retorna a partir do passo P8.  
 
 <a name="a3"/>  
 
 ### A3. Não há Ativos a cadastrar na carteira:  
 * A3.1 No passo P9, o ator deixa os campos de inserção de ativos em branco e clica em Salvar.  
 * A3.2 O sistema pede confirmação da criação da carteira sem ativos [(MSG002)](./regras_mensagens/#msg002).
-* A3.3 O ator clica em Sim, confirmando a opção.
+* A3.3 O ator confirma a opção.
 * A3.4 O sistema salva a carteira sem nenhum ativo cadastrado e o caso de uso se encerra.  
 
 ## Fluxos de Exceção:  

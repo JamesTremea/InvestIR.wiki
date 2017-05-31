@@ -25,9 +25,9 @@
 - Somente o Usuário terá acesso aos dados de sua carteira. O Administrador terá acesso apenas aos dados de contato e Login do Usuário, excetuando a senha, que somente será de conhecimento do Usuário.
 
 
-## 3. Padrão de Navegação e Lay Out   
+## 3. Padrão de Navegação e Layout   
 
-### 3.1 (RNF006) - Lay Out geral   
+### 3.1 (RNF006) - Layout geral   
 - O sistema deve apresentar uma interface gráfica padronizada, baseada no template StartBootstrap SB Admin 2 ou outro equivalente. A janela será dividida em 3 partes: Uma barra superior com informações do Usuário logado, botão de logout e opções de exibição da tela; um menu de navegação entre as funcionalidades e busca por palavra à esquerda ocupando, no máximo, 25% da largura da tela; e uma janela ocupando o restante da tela, onde aparecerão as informações e formulários relacionados à funcionalidade selecionada.
 
 ### 3.2 (RNF007) - Facilidade de uso 

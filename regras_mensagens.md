@@ -154,7 +154,7 @@ Para executar a alteração, é necessário que seja informada a senha atual.
 
 ### RNG021 - Esquecimento de Senha   
 O sistema deve disponibilizar a funcionalidade de redefinição da senha do usuário para uso em caso de esquecimento desta pelo usuário. Esta opção poderá ser executada pelo próprio usuário, na tela de Login do sistema, ou pelo Administrador, mediante solicitação do próprio usuário via e-mail.  
-A senha do usuário somente será redefinida após o usuário confirmar essa solicitação através de uma mensagem enviada pelo próprio sistema para o seu e-mail pessoal.
+A senha do usuário somente será redefinida após o usuário confirmar essa solicitação através de uma mensagem enviada, pelo próprio sistema ou pelo Administrador, para o seu e-mail pessoal.
 
 
 <a name="rng022"/>
@@ -256,7 +256,7 @@ Erro ao realizar a importação da nota (**Erro**)
 <a name="msg007"/>    
 
 ### MSG007:  
-{xxxxxx} inserida com sucesso  (**Notificação**)  
+{x} inserida com sucesso  (**Notificação**)  
 
 
 <a name="msg008"/>    
